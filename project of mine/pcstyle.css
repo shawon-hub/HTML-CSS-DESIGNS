@@ -1,0 +1,135 @@
+/*reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  sans-serif;
+}
+/*flex makes it center of the screen*/
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*the whole card*/
+.container{
+ display: flex;
+ justify-content: space-evenly;
+ gap: 20px;
+}
+/*the card 1*/
+.ct1{
+    display: flex;
+    flex-direction: column;
+    width: 370px;
+    background: #e8f1ff;
+    border-radius: 20px;
+    padding: 50px;
+}
+/*the card 2*/
+.ct2{
+    display: flex;
+    flex-direction: column;
+    width: 370px;
+    background: #0066ff;
+    border-radius: 20px;
+    padding: 50px;
+}
+.ct2 p{
+    color: #e8f1ff;
+}
+/*free title*/
+.free{
+         padding: 12px;
+        font-size: 14px;
+        font-weight: bold;
+        color: #0066ff; 
+}
+
+/*description*/
+.paragraph{
+    font-size: 14px;
+    color: #757575;
+    font-weight: 400;
+    padding: 12px;
+}
+
+    
+/*price*/
+.price{
+    padding: 10px;
+    font-size: 60px;
+    font-weight: bold;
+}
+/*sub-title*/
+.subp{
+    font-size: 16px;
+    color: #757575;
+    padding-top: 12px;
+    padding-left: 12px;
+}
+/*list1*/
+.list{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 12px;
+}
+
+.list i{
+    display: flex;
+    align-items: flex-start;
+    color: blue;
+    width: 80%;
+    gap: 15px;
+   text-align: center;
+}
+.list ul p{
+    font-size: 14px;
+    font-weight: 100;
+    text-align: center;
+    color: black;
+    margin: 4px 0;
+}
+/*list2*/
+.list2{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 12px;
+}
+
+.list2 i{
+    display: flex;
+    align-items: flex-start;
+    color: white;
+    width: 90%;
+    gap: 15px;
+   text-align: center;
+}
+.list2 ul p{
+    font-size: 14px;
+    font-weight: 100;
+    text-align: center;
+    color: white;
+    margin: 4px 0;
+}
+/*button1*/
+button{
+  background: #0066ff;
+  border: none;
+  padding: 10px 0;
+  border-radius: 10px;
+  color: #e8f1ff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+button:hover{
+    opacity: 0.8;
+}
+/*button2*/
+.ct2 button{
+    background: #e8f1ff;
+    color: black;
+}
